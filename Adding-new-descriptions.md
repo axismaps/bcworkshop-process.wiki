@@ -14,4 +14,4 @@ The system then compiles html from the header, style, and footer sections of the
 
 The final result is html that is injected into the `aside` in `index.html`.
 
-*Note look at `/bcworkshop-services/js/template.js` for more complicated examples.*
+*Note:* look at `/bcworkshop-services/js/template.js` for more complicated examples.
